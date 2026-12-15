@@ -16,14 +16,16 @@
               "": "Amber (P3)",
               "amber-cathode-green": "Green (P1)",
               "amber-cathode-white": "Paper White (P4)",
-              "amber-cathode-blue": "Blue-White (P7)"
+              "amber-cathode-blue": "Blue-White (P7)",
+              "amber-cathode-maroon": "Maroon"
             },
             "onChange": {
               "action": "set-class-from-list",
               "classes": [
                 "amber-cathode-green",
                 "amber-cathode-white",
-                "amber-cathode-blue"
+                "amber-cathode-blue",
+                "amber-cathode-maroon"
               ]
             }
           }
