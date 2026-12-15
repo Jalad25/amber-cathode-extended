@@ -300,6 +300,70 @@ body.amber-cathode-blue {
 }
 
 /* ============================================
+   MAROON PALETTE (non-phosphor)
+   ============================================ */
+body.amber-cathode-maroon {
+  /* --- Backgrounds / blacks --- */
+  --amber-cathode-black-deep: #060203;
+  --amber-cathode-black: #080304;
+  --amber-cathode-black-alt: #0a0405;
+  --amber-cathode-bg-base: #0c0506;
+  --amber-cathode-bg-form: #0e0607;
+  --amber-cathode-bg-base-alt: #120709;
+
+  /* --- Dark maroon surfaces (interactive / modifiers) --- */
+  --amber-cathode-surface-900: #1e0a0c;
+  --amber-cathode-success-bg: #0f1a0a;
+  --amber-cathode-pill-text: #2a0a0e;
+  --amber-cathode-surface-850: #2a1013;
+
+  /* --- Borders --- */
+  --amber-cathode-border: #2e0f12;
+  --amber-cathode-border-dim: #42161a;
+
+  /* --- Error backgrounds --- */
+  --amber-cathode-error-bg: #2a1505;
+  --amber-cathode-error-bg-hover: #3a2008;
+
+  /* --- Faint / muted --- */
+  --amber-cathode-faint: #6a5456;
+  --amber-cathode-dim: #8a7274;
+  --amber-cathode-muted: #a8918f;
+  --amber-cathode-soft: #d0c4c2;
+  --amber-cathode-text: #e4dcda;
+  --amber-cathode-bright-soft: #f2eceb;
+
+  /* --- Accent maroons --- */
+  --amber-cathode-accent-deep: #a8323c;
+  --amber-cathode-accent: #cc5560;
+  --amber-cathode-accent-light: #e8909a;
+
+  /* --- Heading color --- */
+  --amber-cathode-head-1: #d45a64;
+  --amber-cathode-head-2: #c84e58;
+  --amber-cathode-head-3: #bc444e;
+  --amber-cathode-head-4: #b03a45;
+  --amber-cathode-head-5: #a4323d;
+  --amber-cathode-head-6: #982a36;
+
+  /* --- Status colors --- */
+  --amber-cathode-error: #ff9944;
+  --amber-cathode-error-hover: #ffb066;
+  --amber-cathode-success: #88b060;
+
+  /* --- RGB glow triplets --- */
+  --amber-cathode-rgb-accent: 204, 85, 96;
+  --amber-cathode-rgb-warm: 168, 50, 60;
+  --amber-cathode-rgb-text: 228, 220, 218;
+  --amber-cathode-rgb-accent-light: 232, 144, 154;
+  --amber-cathode-rgb-accent-deep: 168, 50, 60;
+  --amber-cathode-rgb-error-bg: 42, 21, 5;
+
+  /* --- Image tint (maroon duotone) --- */
+  --amber-cathode-img-filter: sepia(1) saturate(2.5) brightness(0.65) hue-rotate(-40deg) contrast(1.1);
+}
+
+/* ============================================
    OBSIDIAN CSS VARIABLE OVERRIDES
    ============================================ */
 .theme-dark,
