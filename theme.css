@@ -359,7 +359,7 @@ body.amber-cathode-maroon {
   --amber-cathode-rgb-accent-deep: 168, 50, 60;
   --amber-cathode-rgb-error-bg: 42, 21, 5;
 
-  /* --- Image tint (maroon duotone) --- */
+  /* --- Image maroon duotone tint --- */
   --amber-cathode-img-filter: sepia(1) saturate(2.5) brightness(0.65) hue-rotate(-40deg) contrast(1.1);
 }
 

@@ -9,11 +9,12 @@ An Obsidian dark theme inspired by 80s amber CRT monitors and BBS (Bulletin Boar
 
 ## Features
 
-- **Multiple phosphor palettes** — switch between four authentic CRT phosphors:
+- **Multiple phosphor palettes** — switch between four authentic CRT phosphors or one of the non-phosphor type palettes:
   - **Amber (P3)** — the classic amber terminal (default)
   - **Green (P1)** — the iconic yellow-green "green screen"
   - **Paper White (P4)** — monochrome black-and-white monitor
   - **Blue-White (P7)** — blue flash with yellow-green persistence
+  - **Maroon** — maroon accents on white/grey text
 - **Full-window CRT effects** — applied across the *entire* app, not just notes, all simulating an electron beam raster:
   - **Scanlines** — horizontal line overlay simulating the raster line structure
   - **Running line** — a rolling band simulating the electron beam's vertical retrace sweep
