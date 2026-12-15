@@ -68,6 +68,7 @@ To switch palettes manually, add the matching class to `<body>` via a snippet:
 | Green (P1) | `amber-cathode-green` |
 | Paper White (P4) | `amber-cathode-white` |
 | Blue-White (P7) | `amber-cathode-blue` |
+| Maroon | `amber-cathode-maroon` |
 
 To disable an individual CRT effect, add the matching class to `<body>`:
 
